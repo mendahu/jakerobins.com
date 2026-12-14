@@ -11,7 +11,7 @@ type Props = HeadConfig;
 <link
   rel="apple-touch-icon"
   sizes={Astro.props.favicon.appleTouch.sizes}
-  href={Astro.props.favicon.appleTouch.sizes}
+  href={Astro.props.favicon.appleTouch.href}
 />
 {
   Astro.props.favicon.defaults.map((f) => (
@@ -22,7 +22,7 @@ type Props = HeadConfig;
 <link
   rel="mask-icon"
   href={Astro.props.favicon.safari.href}
-  color={Astro.props.favicon.safari.href}
+  color={Astro.props.favicon.safari.color}
 />
 <meta
   name="msapplication-TileColor"
