@@ -25,7 +25,7 @@ interface Props {
           }
           return (
             <li>
-              <a href={post.slug}>{post.name}</a> -{" "}
+              <a href={`/blog/${post.slug}`}>{post.name}</a> -{" "}
               {format(new Date(post.first_published_at), "PPP")}
             </li>
           );
